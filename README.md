@@ -1,28 +1,17 @@
 # Beichen Wang (王北辰)
 
-Ph.D. student in **Computational and Applied Mathematics** at **Qiuzhen College, Tsinghua University** (2026.09-2029.06).
+I'm a PhD student at Tsinghua University. I study how large language models reason about financial data. I also work on molecular design and the mathematics of composite materials.
 
-I work at the intersection of **Transformer-based large language models**, **quantitative research**, **computational mathematics**, and **AI for Science**. My current interests include autoregressive modeling, LLM agents, event-driven market signals, and research workflow automation.
+## Financial research
 
-## Current Focus
+I build agents that trace figures in company reports back to their sources. When a company revises a figure, I check which version an analyst could have seen on a given date.
 
-- **Transformer-based and autoregressive models**: large language models, tool use, retrieval, agents, and structured reasoning workflows.
-- **LLM-assisted quantitative research**: event-driven signal extraction, news-to-signal pipelines, time-series modeling, and risk-aware validation.
-- **Computational mathematics**: numerical methods, PDEs, multiscale modeling, homogenization theory, and scientific computing.
-- **AI for Science**: AI-assisted mathematical discovery, molecular/material design, and research automation.
+My private AI-for-Trading prototype extracts events from financial news and turns them into signals that I evaluate against live market data.
 
-## Selected Work
+## Selected papers
 
-- [**AI Mathematician as a Partner in Advancing Mathematical Discovery - A Case Study in Homogenization Theory**](https://arxiv.org/abs/2510.26380), ICAIS 2025 Outstanding Paper.
-- [**Quantitative Homogenization Theory for Lamé-Stokes Coupled Systems**](https://arxiv.org/abs/2606.05098), single-author preprint.
-- **Private AI-for-Trading research prototype**, focused on event-driven market signals, structured information extraction, and live-market validation.
+- [Quantitative Homogenization and Uniform Lipschitz Estimates for Lamé-Stokes Systems](https://arxiv.org/abs/2606.05098) · Sole author, 2026
+- [OLEDLM: A Unified Language Model for OLED Molecular Design](https://arxiv.org/abs/2607.20194) · Co-author, 2026
+- [AI Mathematician as a Partner in Advancing Mathematical Discovery — A Case Study in Homogenization Theory](https://arxiv.org/abs/2510.26380) · ICAIS 2025 Responsible AI Research Award
 
-## Links
-
-- Academic profile: [academic-profile](https://github.com/Ms-March7/academic-profile)
-- Email: [wbc23@mails.tsinghua.edu.cn](mailto:wbc23@mails.tsinghua.edu.cn)
-- GitHub: [Ms-March7](https://github.com/Ms-March7)
-
-## Open To
-
-Research internships and collaborations in **quantitative research**, **LLM systems**, **computational mathematics**, and **AI for Science**.
+[Academic profile](https://github.com/Ms-March7/academic-profile) · [1277990806@qq.com](mailto:1277990806@qq.com)
