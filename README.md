@@ -1,6 +1,6 @@
 # Beichen Wang (王北辰)
 
-I'm a PhD student at Tsinghua University. I study how large language models reason about financial data. I also work on molecular design and the mathematics of composite materials.
+I'm a PhD student at Tsinghua University and a research intern at Tencent FinTech through Project Up (腾讯青云计划). I study how large language models reason about financial data. I also work on molecular design and the mathematics of composite materials.
 
 ## Financial research
 
